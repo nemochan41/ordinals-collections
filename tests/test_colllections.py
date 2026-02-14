@@ -16,6 +16,7 @@ def test_home_structure():
         ".git",
         "collections",
         ".circleci",
+        ".claude",
         "notebooks",
         "scripts"
     ]
